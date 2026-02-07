@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e9f1f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+}
+
+.container {
+    width: 1000px;
+    max-width: 95%;
+    background: white;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.calculator {
+    width: 50%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    border: 2px solid red;
+}
+
+.results {
+    width: 50%;
+    background: #0a2a43;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.results h2 {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.results p {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.header h1 {
+    font-size: 22px;
+}
+
+.header a {
+    font-size: 14px;
+    color: #0a2a43;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row div {
+    flex: 1;
+}
+
+.radio-group {
+    margin: 20px 0;
+}
+
+.radio-group label {
+    display: block;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #d6df4a;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calculator, .calculator * {
+    text-align: left!important;
+}
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: #d9534f;
+    font-size: 13px;
+    margin: 10px 0 15px;
+}
+
+input:focus,
+button:focus {
+    outline: 2px solid #d6df4a;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+@media ( max-width: 768px ) {
+    .container {
+        flex-direction: column;
+    }
+    .calculator,
+    .results {
+        width: 100%;
+    }
+}
